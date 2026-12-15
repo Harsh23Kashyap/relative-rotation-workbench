@@ -1,0 +1,262 @@
+{
+  "state": "passed",
+  "result_json_equal": true,
+  "all36_trace_arrays_equal": true,
+  "archive_hashes_all_equal": true,
+  "files": [
+    {
+      "file": "128-binary16-direct32.npz",
+      "first": "c1ec4fbbafd69f72541f260d5c7845551e9c55b518168911e874869f9d53b4c9",
+      "fresh": "c1ec4fbbafd69f72541f260d5c7845551e9c55b518168911e874869f9d53b4c9",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary16-direct_native.npz",
+      "first": "bdd0448c54f5859efe66a39b3f188ed3080e6f2c5fdf5ebb171db222d0076c36",
+      "fresh": "bdd0448c54f5859efe66a39b3f188ed3080e6f2c5fdf5ebb171db222d0076c36",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary16-normalize_each_step.npz",
+      "first": "6410dd048f695057787794e0f634e7b6859b4f1307312390bb3a0eabbe9a58e1",
+      "fresh": "6410dd048f695057787794e0f634e7b6859b4f1307312390bb3a0eabbe9a58e1",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary16-recurrence.npz",
+      "first": "345bb9c9558da4046ca9fc4a39e6bdb918c7d77b0221b052d8274c54d995a480",
+      "fresh": "345bb9c9558da4046ca9fc4a39e6bdb918c7d77b0221b052d8274c54d995a480",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary16-refresh256.npz",
+      "first": "e88d392d1284172f240d438bdb10ee279271786642e818cb73648a041bcba7cd",
+      "fresh": "e88d392d1284172f240d438bdb10ee279271786642e818cb73648a041bcba7cd",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary16-refresh64.npz",
+      "first": "98a34cb8b0cda512517408d495f26337eef197d147c1f692bc67ed186f5479b7",
+      "fresh": "98a34cb8b0cda512517408d495f26337eef197d147c1f692bc67ed186f5479b7",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary32-direct32.npz",
+      "first": "c1ec4fbbafd69f72541f260d5c7845551e9c55b518168911e874869f9d53b4c9",
+      "fresh": "c1ec4fbbafd69f72541f260d5c7845551e9c55b518168911e874869f9d53b4c9",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary32-direct_native.npz",
+      "first": "c1ec4fbbafd69f72541f260d5c7845551e9c55b518168911e874869f9d53b4c9",
+      "fresh": "c1ec4fbbafd69f72541f260d5c7845551e9c55b518168911e874869f9d53b4c9",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary32-normalize_each_step.npz",
+      "first": "c8787c45413a2d9c2dfececfda72e1d6fcc57a1d52daaa198f533962394655a0",
+      "fresh": "c8787c45413a2d9c2dfececfda72e1d6fcc57a1d52daaa198f533962394655a0",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary32-recurrence.npz",
+      "first": "786b06126504d37c71c2a26c1a10428966fcbd1c73116f92c642ec00d9b19308",
+      "fresh": "786b06126504d37c71c2a26c1a10428966fcbd1c73116f92c642ec00d9b19308",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary32-refresh256.npz",
+      "first": "05c23141927b377642ecc8583acd9829de8d30935567f37ec5252c6f8c343a55",
+      "fresh": "05c23141927b377642ecc8583acd9829de8d30935567f37ec5252c6f8c343a55",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "128-binary32-refresh64.npz",
+      "first": "a2b7421d8e916b15e9dff18531994c0ede01548383deb254a227bed34fe98211",
+      "fresh": "a2b7421d8e916b15e9dff18531994c0ede01548383deb254a227bed34fe98211",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary16-direct32.npz",
+      "first": "8d3251849c866d9263272657ce91a44838b50a23366917c80a133ff1989b082b",
+      "fresh": "8d3251849c866d9263272657ce91a44838b50a23366917c80a133ff1989b082b",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary16-direct_native.npz",
+      "first": "551e41ee1451c4d59b1215bd2a6e4112fef0997f8cc4909a9d58181634086252",
+      "fresh": "551e41ee1451c4d59b1215bd2a6e4112fef0997f8cc4909a9d58181634086252",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary16-normalize_each_step.npz",
+      "first": "063300023ed4d2b9f268bbc91b4e7e302b2cb22c06ed4000e44162fcd38ff94b",
+      "fresh": "063300023ed4d2b9f268bbc91b4e7e302b2cb22c06ed4000e44162fcd38ff94b",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary16-recurrence.npz",
+      "first": "066225aa113f3656f43c6d7c886f2a92f2d9f513070461242df23b8406b2f7d5",
+      "fresh": "066225aa113f3656f43c6d7c886f2a92f2d9f513070461242df23b8406b2f7d5",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary16-refresh256.npz",
+      "first": "ec2b978c0fe86898e53d4dc4e1ecc8f8c876f3ff309d70ef85611ef6c8ad1d11",
+      "fresh": "ec2b978c0fe86898e53d4dc4e1ecc8f8c876f3ff309d70ef85611ef6c8ad1d11",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary16-refresh64.npz",
+      "first": "d85331d8d0972444863a8e72485a8fd84593aca26e846bb00e4897931f7598e7",
+      "fresh": "d85331d8d0972444863a8e72485a8fd84593aca26e846bb00e4897931f7598e7",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary32-direct32.npz",
+      "first": "8d3251849c866d9263272657ce91a44838b50a23366917c80a133ff1989b082b",
+      "fresh": "8d3251849c866d9263272657ce91a44838b50a23366917c80a133ff1989b082b",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary32-direct_native.npz",
+      "first": "8d3251849c866d9263272657ce91a44838b50a23366917c80a133ff1989b082b",
+      "fresh": "8d3251849c866d9263272657ce91a44838b50a23366917c80a133ff1989b082b",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary32-normalize_each_step.npz",
+      "first": "c271f384f3fb9e68178c1a0b663365c594dca638f7a2ceeaaf9ff48487c3e2f6",
+      "fresh": "c271f384f3fb9e68178c1a0b663365c594dca638f7a2ceeaaf9ff48487c3e2f6",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary32-recurrence.npz",
+      "first": "43bf56890d90a79d11bf8c0c67f9d11979da964c81a8836f100f3fbbf6c70b53",
+      "fresh": "43bf56890d90a79d11bf8c0c67f9d11979da964c81a8836f100f3fbbf6c70b53",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary32-refresh256.npz",
+      "first": "1ae31968166db9d6cf6da457558eb964bda3c77df299555ed923c9924e7f89fc",
+      "fresh": "1ae31968166db9d6cf6da457558eb964bda3c77df299555ed923c9924e7f89fc",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "256-binary32-refresh64.npz",
+      "first": "d1c01e97d6324878a005e56598060099406f9e0be2bdf60286f2b996ed282223",
+      "fresh": "d1c01e97d6324878a005e56598060099406f9e0be2bdf60286f2b996ed282223",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary16-direct32.npz",
+      "first": "dab238aedb830bebd3e423d030f8b2c72df524ce54e992e1d462a4bcf6d87f17",
+      "fresh": "dab238aedb830bebd3e423d030f8b2c72df524ce54e992e1d462a4bcf6d87f17",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary16-direct_native.npz",
+      "first": "212af8d53ac1a1fd4336589ffc34b9a066324e93b65c9b27e6afd9690dd39ed1",
+      "fresh": "212af8d53ac1a1fd4336589ffc34b9a066324e93b65c9b27e6afd9690dd39ed1",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary16-normalize_each_step.npz",
+      "first": "061e896a8f20c12adc317859be76c190f4a8c1f2591f870fd362710c4869d215",
+      "fresh": "061e896a8f20c12adc317859be76c190f4a8c1f2591f870fd362710c4869d215",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary16-recurrence.npz",
+      "first": "8dba8f8e043ff89f2ab732950e556c3a86282b663c6eb47b73191b93b354163a",
+      "fresh": "8dba8f8e043ff89f2ab732950e556c3a86282b663c6eb47b73191b93b354163a",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary16-refresh256.npz",
+      "first": "492780d52f8e5ec251484611bcf6fbcba6ced6ec6fa119fd0f0d9224dfa628c8",
+      "fresh": "492780d52f8e5ec251484611bcf6fbcba6ced6ec6fa119fd0f0d9224dfa628c8",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary16-refresh64.npz",
+      "first": "cfb04abe4b186cf73900c1c5d34c26d8276d23d96362fd785b20cec009d5aa39",
+      "fresh": "cfb04abe4b186cf73900c1c5d34c26d8276d23d96362fd785b20cec009d5aa39",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary32-direct32.npz",
+      "first": "dab238aedb830bebd3e423d030f8b2c72df524ce54e992e1d462a4bcf6d87f17",
+      "fresh": "dab238aedb830bebd3e423d030f8b2c72df524ce54e992e1d462a4bcf6d87f17",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary32-direct_native.npz",
+      "first": "dab238aedb830bebd3e423d030f8b2c72df524ce54e992e1d462a4bcf6d87f17",
+      "fresh": "dab238aedb830bebd3e423d030f8b2c72df524ce54e992e1d462a4bcf6d87f17",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary32-normalize_each_step.npz",
+      "first": "e18b0e64db54669a3736e68a0062445cdff54c1eae339b935a162b74b3dbbf14",
+      "fresh": "e18b0e64db54669a3736e68a0062445cdff54c1eae339b935a162b74b3dbbf14",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary32-recurrence.npz",
+      "first": "9cf193062c8ef10136930d0c0c8c6fdc21cb9a5e82d8cfad649d715ce9e7c691",
+      "fresh": "9cf193062c8ef10136930d0c0c8c6fdc21cb9a5e82d8cfad649d715ce9e7c691",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary32-refresh256.npz",
+      "first": "a756cbef7a1e3a11ee37f911812f21ee6b60c4b8bfef06af1bbe6e1c52a3d307",
+      "fresh": "a756cbef7a1e3a11ee37f911812f21ee6b60c4b8bfef06af1bbe6e1c52a3d307",
+      "equal": true,
+      "arrays_equal": true
+    },
+    {
+      "file": "64-binary32-refresh64.npz",
+      "first": "568be432aa55ac2af31088063ad7606efd2f21f282498742aac4af0ec0bb6757",
+      "fresh": "568be432aa55ac2af31088063ad7606efd2f21f282498742aac4af0ec0bb6757",
+      "equal": true,
+      "arrays_equal": true
+    }
+  ],
+  "independent_validation": "fresh-run/independent-validation.json",
+  "validation_extension": "After first outcomes, checker extended only to reconstruct all saved refresh same-block/cross-boundary strata; runner/cohort/results unchanged. Original first checker remains at14e28b4."
+}

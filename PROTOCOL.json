@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "question": "Under explicitly assumed recurrence arithmetic, does unit-norm correction preserve relative RoPE rotation, and how do fixed refresh intervals compare with direct evaluation?",
+  "paper": "https://arxiv.org/abs/2507.09010v1",
+  "source_boundary": "Eq6 component assumption sweep; author recurrence precision unspecified; no author hardware/model pipeline execution.",
+  "widths": [
+    64,
+    128,
+    256
+  ],
+  "precisions": [
+    "binary16",
+    "binary32"
+  ],
+  "positions": 8192,
+  "theta": "10000**(-2*j/d), j=0..d/2-1; host binary64 constants, then target rounding",
+  "methods": [
+    "recurrence",
+    "normalize_each_step",
+    "refresh64",
+    "refresh256",
+    "direct_native",
+    "direct32"
+  ],
+  "arithmetic": "Separate target-rounded products and additions, no FMA; real next=c*x-s*y, imag next=s*x+c*y. State starts(1,0). No clipping; nonfinite values fail and remain recorded.",
+  "normalization": "After each rounded recurrence step, binary64 hypot/division then target-round each coordinate. This stronger corrective arithmetic is disclosed.",
+  "refresh": "At positive multiples of64/256 replace state by binary64 sin/cos(m*theta) target-rounded; other steps recurrence. No tuning.",
+  "direct": "At every m, binary64 sin/cos(m*theta), then target-round for direct_native; binary32 for direct32 regardless of requested precision. Not an arbitrary-precision oracle.",
+  "gaps": [
+    1,
+    50,
+    750,
+    2048
+  ],
+  "pair_cohort": "For each gap, every integer m from0 through8192-gap; n=m+gap; every frequency. All methods share pairs.",
+  "error": "abs(conj(z_m)*z_n - exp(i*(n-m)*theta)); target-frequency reference uses binary64 theta. Maximum over frequencies equals worst unit-norm full-head dot-product perturbation. No relative division by nearzero scores.",
+  "primary": "For each of6width/precision settings, compare normalize_each_step versus recurrence global maximum error over all pairs at gap750; report six deltas and counts, no aggregate significance/generalization claim.",
+  "secondary": "All4gap extrema, mean errors, norm drift, boundary versus same-block refresh strata; all6methods, no outcome-dependent selection.",
+  "tie": "Strict error order; argmax first row-major(m,frequency), no threshold tuning.",
+  "witness": "q=(1,0), k=(ReD,-ImD)/abs(D), D=conj(z_m)*z_n-reference; q^T Dmatrix k=abs(D). Zero error uses k=(1,0).",
+  "validation": "Independent struct e/f scalar rounder rebuilds recurrence at fixed frequency indices0,1,last and all8193positions for allmethods; samples fixedpositions0,1,49,50,63,64,65,255,256,257,749,750,2048,8192. mpmath80 checks reference and reported extrema/witness. Independent checker verifies all extrema from saved traces and recomputes primary.",
+  "reference_scope": "Separately report mathematical theta highprecision deviation at extrema; generated recurrence targets specified binary64 theta. No downstream perplexity, silicon energy, timing or hardware improvement claims.",
+  "budget": "Record recurrence steps, normalization calls and anchor calls; mathematical counts only, not chip operation energy.",
+  "first_failure_policy": "Preserve logs and outputs in immutable first-run directory; amend before rerun, never overwrite first outcomes.",
+  "public_data": "Per-setting summaries, fixed selected traces, extrema witness, source/method; fullNPZ private optional receipts; no PDF redistribution.",
+  "cpu_only": true,
+  "outreach": false
+}

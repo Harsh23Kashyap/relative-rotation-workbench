@@ -1,0 +1,874 @@
+{
+  "state": "passed",
+  "settings": 36,
+  "extrema_checked": 144,
+  "scalar_state_samples": 1512,
+  "mpmath_decimal_digits": 80,
+  "high_precision": [
+    {
+      "setting": "64-binary16-recurrence",
+      "gap": 1,
+      "error80": 42.5421299271128,
+      "mathematical_theta_reference_difference": 2.2987946181809528e-17
+    },
+    {
+      "setting": "64-binary16-recurrence",
+      "gap": 50,
+      "error80": 41.9966619840986,
+      "mathematical_theta_reference_difference": 1.1493973090904763e-15
+    },
+    {
+      "setting": "64-binary16-recurrence",
+      "gap": 750,
+      "error80": 35.509684985579796,
+      "mathematical_theta_reference_difference": 1.7240959636357146e-14
+    },
+    {
+      "setting": "64-binary16-recurrence",
+      "gap": 2048,
+      "error80": 26.289676103534614,
+      "mathematical_theta_reference_difference": 4.707931378034591e-14
+    },
+    {
+      "setting": "64-binary16-normalize_each_step",
+      "gap": 1,
+      "error80": 0.000976691612277653,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "64-binary16-normalize_each_step",
+      "gap": 50,
+      "error80": 0.021089932936249507,
+      "mathematical_theta_reference_difference": 5.63928135948304e-19
+    },
+    {
+      "setting": "64-binary16-normalize_each_step",
+      "gap": 750,
+      "error80": 0.3150045166740987,
+      "mathematical_theta_reference_difference": 8.458922039224559e-18
+    },
+    {
+      "setting": "64-binary16-normalize_each_step",
+      "gap": 2048,
+      "error80": 0.8371727988616618,
+      "mathematical_theta_reference_difference": 2.3098496448442532e-17
+    },
+    {
+      "setting": "64-binary16-refresh64",
+      "gap": 1,
+      "error80": 0.04427479695617026,
+      "mathematical_theta_reference_difference": 1.2000839394448202e-18
+    },
+    {
+      "setting": "64-binary16-refresh64",
+      "gap": 50,
+      "error80": 0.0384751922801702,
+      "mathematical_theta_reference_difference": 6.000419697224101e-17
+    },
+    {
+      "setting": "64-binary16-refresh64",
+      "gap": 750,
+      "error80": 0.03590826620041834,
+      "mathematical_theta_reference_difference": 9.00062954583615e-16
+    },
+    {
+      "setting": "64-binary16-refresh64",
+      "gap": 2048,
+      "error80": 0.040964827164419466,
+      "mathematical_theta_reference_difference": 2.4577719079829917e-15
+    },
+    {
+      "setting": "64-binary16-refresh256",
+      "gap": 1,
+      "error80": 0.1654565995843994,
+      "mathematical_theta_reference_difference": 6.24186324848823e-21
+    },
+    {
+      "setting": "64-binary16-refresh256",
+      "gap": 50,
+      "error80": 0.14820801152143642,
+      "mathematical_theta_reference_difference": 3.120931624244115e-19
+    },
+    {
+      "setting": "64-binary16-refresh256",
+      "gap": 750,
+      "error80": 0.14736440575812665,
+      "mathematical_theta_reference_difference": 9.00062954583615e-16
+    },
+    {
+      "setting": "64-binary16-refresh256",
+      "gap": 2048,
+      "error80": 0.1517493047930929,
+      "mathematical_theta_reference_difference": 2.4577719079829917e-15
+    },
+    {
+      "setting": "64-binary16-direct_native",
+      "gap": 1,
+      "error80": 0.0006507771389748784,
+      "mathematical_theta_reference_difference": 6.241863248488229e-20
+    },
+    {
+      "setting": "64-binary16-direct_native",
+      "gap": 50,
+      "error80": 0.0006560445947137929,
+      "mathematical_theta_reference_difference": 3.5935287789234756e-19
+    },
+    {
+      "setting": "64-binary16-direct_native",
+      "gap": 750,
+      "error80": 0.0006641324756279011,
+      "mathematical_theta_reference_difference": 5.390293168385213e-18
+    },
+    {
+      "setting": "64-binary16-direct_native",
+      "gap": 2048,
+      "error80": 0.0006282985784907678,
+      "mathematical_theta_reference_difference": 1.8657604349941905e-15
+    },
+    {
+      "setting": "64-binary16-direct32",
+      "gap": 1,
+      "error80": 7.939220162509319e-08,
+      "mathematical_theta_reference_difference": 4.943431947784804e-20
+    },
+    {
+      "setting": "64-binary16-direct32",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "64-binary16-direct32",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "64-binary16-direct32",
+      "gap": 2048,
+      "error80": 7.855099790391122e-08,
+      "mathematical_theta_reference_difference": 1.4719093878470554e-17
+    },
+    {
+      "setting": "64-binary32-recurrence",
+      "gap": 1,
+      "error80": 0.000637226538999001,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "64-binary32-recurrence",
+      "gap": 50,
+      "error80": 0.0006349736559381127,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "64-binary32-recurrence",
+      "gap": 750,
+      "error80": 0.0006069615114780682,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "64-binary32-recurrence",
+      "gap": 2048,
+      "error80": 0.0005577589817409089,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "64-binary32-normalize_each_step",
+      "gap": 1,
+      "error80": 1.1547832712628844e-07,
+      "mathematical_theta_reference_difference": 1.2403802811983267e-17
+    },
+    {
+      "setting": "64-binary32-normalize_each_step",
+      "gap": 50,
+      "error80": 2.5273063763762243e-06,
+      "mathematical_theta_reference_difference": 8.35895596203888e-19
+    },
+    {
+      "setting": "64-binary32-normalize_each_step",
+      "gap": 750,
+      "error80": 1.3961628332217322e-05,
+      "mathematical_theta_reference_difference": 5.676162554698155e-15
+    },
+    {
+      "setting": "64-binary32-normalize_each_step",
+      "gap": 2048,
+      "error80": 3.719603521037382e-05,
+      "mathematical_theta_reference_difference": 1.549970788269576e-14
+    },
+    {
+      "setting": "64-binary32-refresh64",
+      "gap": 1,
+      "error80": 7.698603646590845e-06,
+      "mathematical_theta_reference_difference": 1.671791192407776e-20
+    },
+    {
+      "setting": "64-binary32-refresh64",
+      "gap": 50,
+      "error80": 6.311794726410912e-06,
+      "mathematical_theta_reference_difference": 8.35895596203888e-19
+    },
+    {
+      "setting": "64-binary32-refresh64",
+      "gap": 750,
+      "error80": 5.854708697460737e-06,
+      "mathematical_theta_reference_difference": 1.253843394305832e-17
+    },
+    {
+      "setting": "64-binary32-refresh64",
+      "gap": 2048,
+      "error80": 5.967949188819907e-06,
+      "mathematical_theta_reference_difference": 3.4238283620511253e-17
+    },
+    {
+      "setting": "64-binary32-refresh256",
+      "gap": 1,
+      "error80": 2.4639668579369865e-05,
+      "mathematical_theta_reference_difference": 1.671791192407776e-20
+    },
+    {
+      "setting": "64-binary32-refresh256",
+      "gap": 50,
+      "error80": 2.1752287650262138e-05,
+      "mathematical_theta_reference_difference": 8.35895596203888e-19
+    },
+    {
+      "setting": "64-binary32-refresh256",
+      "gap": 750,
+      "error80": 2.021666388919381e-05,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "64-binary32-refresh256",
+      "gap": 2048,
+      "error80": 2.1304782195154247e-05,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "64-binary32-direct_native",
+      "gap": 1,
+      "error80": 7.939220162509319e-08,
+      "mathematical_theta_reference_difference": 4.943431947784804e-20
+    },
+    {
+      "setting": "64-binary32-direct_native",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "64-binary32-direct_native",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "64-binary32-direct_native",
+      "gap": 2048,
+      "error80": 7.855099790391122e-08,
+      "mathematical_theta_reference_difference": 1.4719093878470554e-17
+    },
+    {
+      "setting": "64-binary32-direct32",
+      "gap": 1,
+      "error80": 7.939220162509319e-08,
+      "mathematical_theta_reference_difference": 4.943431947784804e-20
+    },
+    {
+      "setting": "64-binary32-direct32",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "64-binary32-direct32",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "64-binary32-direct32",
+      "gap": 2048,
+      "error80": 7.855099790391122e-08,
+      "mathematical_theta_reference_difference": 1.4719093878470554e-17
+    },
+    {
+      "setting": "128-binary16-recurrence",
+      "gap": 1,
+      "error80": 42.5421299271128,
+      "mathematical_theta_reference_difference": 2.2987946181809528e-17
+    },
+    {
+      "setting": "128-binary16-recurrence",
+      "gap": 50,
+      "error80": 41.9966619840986,
+      "mathematical_theta_reference_difference": 1.1493973090904763e-15
+    },
+    {
+      "setting": "128-binary16-recurrence",
+      "gap": 750,
+      "error80": 35.509684985579796,
+      "mathematical_theta_reference_difference": 1.7240959636357146e-14
+    },
+    {
+      "setting": "128-binary16-recurrence",
+      "gap": 2048,
+      "error80": 26.289676103534614,
+      "mathematical_theta_reference_difference": 4.707931378034591e-14
+    },
+    {
+      "setting": "128-binary16-normalize_each_step",
+      "gap": 1,
+      "error80": 0.000976691612277653,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "128-binary16-normalize_each_step",
+      "gap": 50,
+      "error80": 0.021089932936249507,
+      "mathematical_theta_reference_difference": 5.63928135948304e-19
+    },
+    {
+      "setting": "128-binary16-normalize_each_step",
+      "gap": 750,
+      "error80": 0.3150045166740987,
+      "mathematical_theta_reference_difference": 8.458922039224559e-18
+    },
+    {
+      "setting": "128-binary16-normalize_each_step",
+      "gap": 2048,
+      "error80": 0.8371727988616618,
+      "mathematical_theta_reference_difference": 2.3098496448442532e-17
+    },
+    {
+      "setting": "128-binary16-refresh64",
+      "gap": 1,
+      "error80": 0.04427479695617026,
+      "mathematical_theta_reference_difference": 1.2000839394448202e-18
+    },
+    {
+      "setting": "128-binary16-refresh64",
+      "gap": 50,
+      "error80": 0.0384751922801702,
+      "mathematical_theta_reference_difference": 6.000419697224101e-17
+    },
+    {
+      "setting": "128-binary16-refresh64",
+      "gap": 750,
+      "error80": 0.03590826620041834,
+      "mathematical_theta_reference_difference": 9.00062954583615e-16
+    },
+    {
+      "setting": "128-binary16-refresh64",
+      "gap": 2048,
+      "error80": 0.040964827164419466,
+      "mathematical_theta_reference_difference": 2.4577719079829917e-15
+    },
+    {
+      "setting": "128-binary16-refresh256",
+      "gap": 1,
+      "error80": 0.1654565995843994,
+      "mathematical_theta_reference_difference": 6.24186324848823e-21
+    },
+    {
+      "setting": "128-binary16-refresh256",
+      "gap": 50,
+      "error80": 0.14820801152143642,
+      "mathematical_theta_reference_difference": 3.120931624244115e-19
+    },
+    {
+      "setting": "128-binary16-refresh256",
+      "gap": 750,
+      "error80": 0.14736440575812665,
+      "mathematical_theta_reference_difference": 9.00062954583615e-16
+    },
+    {
+      "setting": "128-binary16-refresh256",
+      "gap": 2048,
+      "error80": 0.1517493047930929,
+      "mathematical_theta_reference_difference": 2.4577719079829917e-15
+    },
+    {
+      "setting": "128-binary16-direct_native",
+      "gap": 1,
+      "error80": 0.0006507771389748784,
+      "mathematical_theta_reference_difference": 6.241863248488229e-20
+    },
+    {
+      "setting": "128-binary16-direct_native",
+      "gap": 50,
+      "error80": 0.0006560445947137929,
+      "mathematical_theta_reference_difference": 3.5935287789234756e-19
+    },
+    {
+      "setting": "128-binary16-direct_native",
+      "gap": 750,
+      "error80": 0.0006641324756279011,
+      "mathematical_theta_reference_difference": 5.390293168385213e-18
+    },
+    {
+      "setting": "128-binary16-direct_native",
+      "gap": 2048,
+      "error80": 0.0006282985784907678,
+      "mathematical_theta_reference_difference": 1.8657604349941905e-15
+    },
+    {
+      "setting": "128-binary16-direct32",
+      "gap": 1,
+      "error80": 8.073221295888915e-08,
+      "mathematical_theta_reference_difference": 7.760437468651189e-19
+    },
+    {
+      "setting": "128-binary16-direct32",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "128-binary16-direct32",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "128-binary16-direct32",
+      "gap": 2048,
+      "error80": 7.893550709547459e-08,
+      "mathematical_theta_reference_difference": 1.7111290037059717e-15
+    },
+    {
+      "setting": "128-binary32-recurrence",
+      "gap": 1,
+      "error80": 0.000637226538999001,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "128-binary32-recurrence",
+      "gap": 50,
+      "error80": 0.0006349736559381127,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "128-binary32-recurrence",
+      "gap": 750,
+      "error80": 0.0006069615114780682,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "128-binary32-recurrence",
+      "gap": 2048,
+      "error80": 0.0005577589817409089,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "128-binary32-normalize_each_step",
+      "gap": 1,
+      "error80": 1.1939443721395733e-07,
+      "mathematical_theta_reference_difference": 1.6871226226293809e-19
+    },
+    {
+      "setting": "128-binary32-normalize_each_step",
+      "gap": 50,
+      "error80": 2.5273063763762243e-06,
+      "mathematical_theta_reference_difference": 8.35895596203888e-19
+    },
+    {
+      "setting": "128-binary32-normalize_each_step",
+      "gap": 750,
+      "error80": 1.3961628332217322e-05,
+      "mathematical_theta_reference_difference": 5.676162554698155e-15
+    },
+    {
+      "setting": "128-binary32-normalize_each_step",
+      "gap": 2048,
+      "error80": 3.719603521037382e-05,
+      "mathematical_theta_reference_difference": 1.549970788269576e-14
+    },
+    {
+      "setting": "128-binary32-refresh64",
+      "gap": 1,
+      "error80": 7.698603646590845e-06,
+      "mathematical_theta_reference_difference": 1.671791192407776e-20
+    },
+    {
+      "setting": "128-binary32-refresh64",
+      "gap": 50,
+      "error80": 6.311794726410912e-06,
+      "mathematical_theta_reference_difference": 8.35895596203888e-19
+    },
+    {
+      "setting": "128-binary32-refresh64",
+      "gap": 750,
+      "error80": 5.873999064158221e-06,
+      "mathematical_theta_reference_difference": 1.8277552168800673e-17
+    },
+    {
+      "setting": "128-binary32-refresh64",
+      "gap": 2048,
+      "error80": 6.262569377301631e-06,
+      "mathematical_theta_reference_difference": 5.4265570658562803e-17
+    },
+    {
+      "setting": "128-binary32-refresh256",
+      "gap": 1,
+      "error80": 2.5268561820634085e-05,
+      "mathematical_theta_reference_difference": 2.4370069558400898e-20
+    },
+    {
+      "setting": "128-binary32-refresh256",
+      "gap": 50,
+      "error80": 2.280366371882212e-05,
+      "mathematical_theta_reference_difference": 1.218503477920045e-18
+    },
+    {
+      "setting": "128-binary32-refresh256",
+      "gap": 750,
+      "error80": 2.3983659119648405e-05,
+      "mathematical_theta_reference_difference": 1.8277552168800673e-17
+    },
+    {
+      "setting": "128-binary32-refresh256",
+      "gap": 2048,
+      "error80": 2.1304782195154247e-05,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "128-binary32-direct_native",
+      "gap": 1,
+      "error80": 8.073221295888915e-08,
+      "mathematical_theta_reference_difference": 7.760437468651189e-19
+    },
+    {
+      "setting": "128-binary32-direct_native",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "128-binary32-direct_native",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "128-binary32-direct_native",
+      "gap": 2048,
+      "error80": 7.893550709547459e-08,
+      "mathematical_theta_reference_difference": 1.7111290037059717e-15
+    },
+    {
+      "setting": "128-binary32-direct32",
+      "gap": 1,
+      "error80": 8.073221295888915e-08,
+      "mathematical_theta_reference_difference": 7.760437468651189e-19
+    },
+    {
+      "setting": "128-binary32-direct32",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "128-binary32-direct32",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "128-binary32-direct32",
+      "gap": 2048,
+      "error80": 7.893550709547459e-08,
+      "mathematical_theta_reference_difference": 1.7111290037059717e-15
+    },
+    {
+      "setting": "256-binary16-recurrence",
+      "gap": 1,
+      "error80": 52.540071085821324,
+      "mathematical_theta_reference_difference": 1.1065392112341128e-18
+    },
+    {
+      "setting": "256-binary16-recurrence",
+      "gap": 50,
+      "error80": 51.87962750907168,
+      "mathematical_theta_reference_difference": 5.532696056170564e-17
+    },
+    {
+      "setting": "256-binary16-recurrence",
+      "gap": 750,
+      "error80": 43.81126348687148,
+      "mathematical_theta_reference_difference": 8.299044084255846e-16
+    },
+    {
+      "setting": "256-binary16-recurrence",
+      "gap": 2048,
+      "error80": 31.484624575642734,
+      "mathematical_theta_reference_difference": 2.266192304607463e-15
+    },
+    {
+      "setting": "256-binary16-normalize_each_step",
+      "gap": 1,
+      "error80": 0.000976691612277653,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "256-binary16-normalize_each_step",
+      "gap": 50,
+      "error80": 0.021089932936249507,
+      "mathematical_theta_reference_difference": 5.63928135948304e-19
+    },
+    {
+      "setting": "256-binary16-normalize_each_step",
+      "gap": 750,
+      "error80": 0.3150045166740987,
+      "mathematical_theta_reference_difference": 8.458922039224559e-18
+    },
+    {
+      "setting": "256-binary16-normalize_each_step",
+      "gap": 2048,
+      "error80": 0.8371727988616618,
+      "mathematical_theta_reference_difference": 2.3098496448442532e-17
+    },
+    {
+      "setting": "256-binary16-refresh64",
+      "gap": 1,
+      "error80": 0.04427479695617026,
+      "mathematical_theta_reference_difference": 1.2000839394448202e-18
+    },
+    {
+      "setting": "256-binary16-refresh64",
+      "gap": 50,
+      "error80": 0.0384751922801702,
+      "mathematical_theta_reference_difference": 6.000419697224101e-17
+    },
+    {
+      "setting": "256-binary16-refresh64",
+      "gap": 750,
+      "error80": 0.036214579319057555,
+      "mathematical_theta_reference_difference": 3.743140377178061e-14
+    },
+    {
+      "setting": "256-binary16-refresh64",
+      "gap": 2048,
+      "error80": 0.040964827164419466,
+      "mathematical_theta_reference_difference": 2.4577719079829917e-15
+    },
+    {
+      "setting": "256-binary16-refresh256",
+      "gap": 1,
+      "error80": 0.1654565995843994,
+      "mathematical_theta_reference_difference": 6.24186324848823e-21
+    },
+    {
+      "setting": "256-binary16-refresh256",
+      "gap": 50,
+      "error80": 0.14820801152143642,
+      "mathematical_theta_reference_difference": 3.120931624244115e-19
+    },
+    {
+      "setting": "256-binary16-refresh256",
+      "gap": 750,
+      "error80": 0.14736440575812665,
+      "mathematical_theta_reference_difference": 9.00062954583615e-16
+    },
+    {
+      "setting": "256-binary16-refresh256",
+      "gap": 2048,
+      "error80": 0.1517493047930929,
+      "mathematical_theta_reference_difference": 2.4577719079829917e-15
+    },
+    {
+      "setting": "256-binary16-direct_native",
+      "gap": 1,
+      "error80": 0.000655182130542048,
+      "mathematical_theta_reference_difference": 1.556262108388727e-18
+    },
+    {
+      "setting": "256-binary16-direct_native",
+      "gap": 50,
+      "error80": 0.0006560445947137929,
+      "mathematical_theta_reference_difference": 3.5935287789234756e-19
+    },
+    {
+      "setting": "256-binary16-direct_native",
+      "gap": 750,
+      "error80": 0.0006641324756279011,
+      "mathematical_theta_reference_difference": 5.390293168385213e-18
+    },
+    {
+      "setting": "256-binary16-direct_native",
+      "gap": 2048,
+      "error80": 0.0006503781153625094,
+      "mathematical_theta_reference_difference": 2.965321840188198e-17
+    },
+    {
+      "setting": "256-binary16-direct32",
+      "gap": 1,
+      "error80": 8.073221295888915e-08,
+      "mathematical_theta_reference_difference": 7.760437468651189e-19
+    },
+    {
+      "setting": "256-binary16-direct32",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "256-binary16-direct32",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "256-binary16-direct32",
+      "gap": 2048,
+      "error80": 8.101501504016335e-08,
+      "mathematical_theta_reference_difference": 2.965321840188198e-17
+    },
+    {
+      "setting": "256-binary32-recurrence",
+      "gap": 1,
+      "error80": 0.000637226538999001,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "256-binary32-recurrence",
+      "gap": 50,
+      "error80": 0.0006349736559381127,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "256-binary32-recurrence",
+      "gap": 750,
+      "error80": 0.0006069615114780682,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "256-binary32-recurrence",
+      "gap": 2048,
+      "error80": 0.0005577589817409089,
+      "mathematical_theta_reference_difference": 0.0
+    },
+    {
+      "setting": "256-binary32-normalize_each_step",
+      "gap": 1,
+      "error80": 1.1939443721395733e-07,
+      "mathematical_theta_reference_difference": 1.6871226226293809e-19
+    },
+    {
+      "setting": "256-binary32-normalize_each_step",
+      "gap": 50,
+      "error80": 2.5273063763762243e-06,
+      "mathematical_theta_reference_difference": 8.35895596203888e-19
+    },
+    {
+      "setting": "256-binary32-normalize_each_step",
+      "gap": 750,
+      "error80": 2.3472416919799274e-05,
+      "mathematical_theta_reference_difference": 3.6101628557010977e-14
+    },
+    {
+      "setting": "256-binary32-normalize_each_step",
+      "gap": 2048,
+      "error80": 6.235904064861494e-05,
+      "mathematical_theta_reference_difference": 9.858151371301132e-14
+    },
+    {
+      "setting": "256-binary32-refresh64",
+      "gap": 1,
+      "error80": 7.698603646590845e-06,
+      "mathematical_theta_reference_difference": 1.671791192407776e-20
+    },
+    {
+      "setting": "256-binary32-refresh64",
+      "gap": 50,
+      "error80": 6.311794726410912e-06,
+      "mathematical_theta_reference_difference": 8.35895596203888e-19
+    },
+    {
+      "setting": "256-binary32-refresh64",
+      "gap": 750,
+      "error80": 5.873999064158221e-06,
+      "mathematical_theta_reference_difference": 1.8277552168800673e-17
+    },
+    {
+      "setting": "256-binary32-refresh64",
+      "gap": 2048,
+      "error80": 6.616904675829238e-06,
+      "mathematical_theta_reference_difference": 3.73188477732315e-17
+    },
+    {
+      "setting": "256-binary32-refresh256",
+      "gap": 1,
+      "error80": 2.6522438474746235e-05,
+      "mathematical_theta_reference_difference": 1.8222093639273194e-20
+    },
+    {
+      "setting": "256-binary32-refresh256",
+      "gap": 50,
+      "error80": 2.402357517832443e-05,
+      "mathematical_theta_reference_difference": 9.111046819636596e-19
+    },
+    {
+      "setting": "256-binary32-refresh256",
+      "gap": 750,
+      "error80": 2.5741320622028936e-05,
+      "mathematical_theta_reference_difference": 1.3666570229454895e-17
+    },
+    {
+      "setting": "256-binary32-refresh256",
+      "gap": 2048,
+      "error80": 2.3549856699270966e-05,
+      "mathematical_theta_reference_difference": 3.73188477732315e-17
+    },
+    {
+      "setting": "256-binary32-direct_native",
+      "gap": 1,
+      "error80": 8.073221295888915e-08,
+      "mathematical_theta_reference_difference": 7.760437468651189e-19
+    },
+    {
+      "setting": "256-binary32-direct_native",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "256-binary32-direct_native",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "256-binary32-direct_native",
+      "gap": 2048,
+      "error80": 8.101501504016335e-08,
+      "mathematical_theta_reference_difference": 2.965321840188198e-17
+    },
+    {
+      "setting": "256-binary32-direct32",
+      "gap": 1,
+      "error80": 8.073221295888915e-08,
+      "mathematical_theta_reference_difference": 7.760437468651189e-19
+    },
+    {
+      "setting": "256-binary32-direct32",
+      "gap": 50,
+      "error80": 8.265104620981556e-08,
+      "mathematical_theta_reference_difference": 3.9882933622325183e-16
+    },
+    {
+      "setting": "256-binary32-direct32",
+      "gap": 750,
+      "error80": 8.229752937492592e-08,
+      "mathematical_theta_reference_difference": 1.5612511283791264e-16
+    },
+    {
+      "setting": "256-binary32-direct32",
+      "gap": 2048,
+      "error80": 8.101501504016335e-08,
+      "mathematical_theta_reference_difference": 2.965321840188198e-17
+    }
+  ],
+  "scope": "All saved error maxima/means reconstructed; fixed scalar samples and highprecision witnesses, not model/hardware validation."
+}
