@@ -47,7 +47,8 @@ document.addEventListener("pointermove", (event) => {
 document.addEventListener("pointerleave", () =>
   document.body.classList.remove("pointer-active"),
 );
-let verified = false, reviewNote = "";
+let verified = false, reviewNote = "", metadataRequest = 0;
+let loadMessage = "Loading saved study…", loadError = "";
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 function syncPresentation() {
   $("theme").setAttribute("aria-pressed", String(document.documentElement.classList.contains("dark")));
@@ -84,17 +85,27 @@ function stop() {
   timer = null;
   if ($("stop")) $("stop").disabled = true;
 }
+function syncDataView() {
+  $("bench-data").hidden = !verified;
+  $("bench-placeholder").hidden = verified;
+  $("export").disabled = !verified;
+  $("load-status").textContent = loadMessage;
+  $("load-error").hidden = !loadError;
+  $("error-text").textContent = loadError;
+  $("placeholder-label").textContent = loadError
+    ? "Saved traces are unavailable. Use Retry saved data above."
+    : "Waiting for verified traces. No pair values are shown yet.";
+  for (const id of ["worst", "width", "gap", "frequency"]) $(id).disabled = !study;
+  document.querySelectorAll("[name=precision]").forEach(input => { input.disabled = !study; });
+}
 function ready(value) {
   verified = value;
-  $("bench-data").hidden = !value;
-  $("export").disabled = !value;
+  syncDataView();
 }
 function fail(error) {
+  loadError = `Saved data could not be verified. ${error.message} Nothing from a previous pair can be exported.`;
+  loadMessage = "Data unavailable";
   ready(false);
-  $("load-error").hidden = false;
-  $("error-text").textContent =
-    `Saved data could not be verified. ${error.message} Nothing from a previous pair can be exported.`;
-  $("load-status").textContent = "Data unavailable";
 }
 function asset(row) {
   return row.traces[Math.floor(state.j / 8)];
@@ -153,9 +164,9 @@ function setup() {
 async function select(worst = false) {
   stop();
   const own = ++ticket;
+  loadError = "";
+  loadMessage = "Verifying saved traces…";
   ready(false);
-  $("load-error").hidden = true;
-  $("load-status").textContent = "Verifying saved traces…";
   current = rowFor(state.method);
   if (worst) {
     const g = current.gaps.find((g) => g.gap === state.gap);
@@ -172,9 +183,9 @@ async function select(worst = false) {
     ]);
     if (own !== ticket) return;
     [trace, control] = values;
+    loadError = "";
+    loadMessage = "Saved traces verified. Pair calculations use binary64 in this browser.";
     ready(true);
-    $("load-status").textContent =
-      "Saved traces verified. Pair calculations use binary64 in this browser.";
     render();
     return true;
   } catch (error) {
@@ -272,6 +283,7 @@ function render() {
   for (const id of ["position", "position-number"]) {
     $(id).max = 8192 - state.gap;
     $(id).value = state.m;
+    $(id).setCustomValidity("");
   }
   $("second-position").textContent = `n = ${p.n}`;
   $("coordinates").textContent =
@@ -528,6 +540,8 @@ const phaseObserver = new IntersectionObserver((entries) => {
 phaseObserver.observe($("phase"));
 new MutationObserver(() => {
   stop();
+  syncPresentation();
+  syncDataView();
   if (study) {
     setup();
     results();
@@ -538,18 +552,23 @@ new MutationObserver(() => {
   }
 }).observe($("ui-content"), { childList: true });
 async function boot() {
+  const own = ++metadataRequest;
+  loadMessage = "Loading saved study…";
+  loadError = "";
+  ready(false);
   try {
     const response = await fetch("study.json", { cache: "no-cache" });
     if (!response.ok)
       throw new Error(`Study returned HTTP ${response.status}.`);
     const candidate = await response.json();
+    if (own !== metadataRequest) return;
     if (candidate.settings?.length !== 36)
       throw new Error("Study cohort is incomplete.");
     study = candidate;
     results();
     await select(true);
   } catch (e) {
-    fail(e);
+    if (own === metadataRequest) fail(e);
   }
 }
 syncPresentation();

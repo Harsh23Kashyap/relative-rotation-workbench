@@ -799,3 +799,9 @@ nav button[aria-current]:hover { background: var(--ink); color: var(--paper); }
 
 button { transition: transform .16s; }
 h1, h2 { letter-spacing: -.035em; }
+
+#frequency { min-width: 135px; }
+.loading-instrument { min-height: 400px; border: 1px solid var(--line); border-radius: 24px; background: var(--surface); display: grid; grid-template-columns: 1.7fr .8fr; align-items: center; gap: 24px; padding: 32px; color: var(--muted); }
+.loading-instrument svg { width: 100%; max-width: 460px; opacity: .45; }
+.loading-instrument p { max-width: 24ch; margin: 0; }
+@media (max-width: 700px) { .loading-instrument { grid-template-columns: 1fr; min-height: 500px; padding: 24px; } }

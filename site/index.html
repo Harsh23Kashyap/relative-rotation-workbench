@@ -10,7 +10,7 @@
     />
     <title>Phase / Pair — a relative rotation workbench</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23243731%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2210%22%20stroke%3D%22%23edf2ed%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M16%2016L25%2012M16%2016L20%2025%22%20stroke%3D%22%23ffb5b5%22%20stroke-width%3D%222%22%2F%3E%3C%2Fsvg%3E"/>
-    <link rel="stylesheet" href="style.css?v=950bb598ccdd" />
+    <link rel="stylesheet" href="style.css?v=04beb538f9d4" />
     <style>
       :root {
         --font-scale: 1;
@@ -70,11 +70,11 @@
                 Start with the saved worst pair, or move the positions yourself.
               </p>
             </div>
-            <button id="worst">Open saved worst pair</button>
+            <button id="worst" disabled>Open saved worst pair</button>
           </div>
           <div class="selectors">
             <label
-              >Head width<select id="width">
+              >Head width<select id="width" disabled>
                 <option>64</option>
                 <option>128</option>
                 <option selected>256</option>
@@ -85,29 +85,30 @@
               <label
                 ><input
                   type="radio"
-                  name="precision"
+                  name="precision" disabled
                   value="binary16"
                   checked
                 />
                 Binary16</label
               ><label
-                ><input type="radio" name="precision" value="binary32" />
+                ><input type="radio" name="precision" disabled value="binary32" />
                 Binary32</label
               >
             </fieldset>
             <label
-              >Pair separation<select id="gap">
+              >Pair separation<select id="gap" disabled>
                 <option>1</option>
                 <option>50</option>
                 <option selected>750</option>
                 <option>2048</option>
               </select></label
-            ><label>Angle pair<select id="frequency"></select></label>
+            ><label>Angle pair<select id="frequency" disabled></select></label>
           </div>
           <fieldset class="methods">
             <legend>How the rotation is evaluated</legend>
-            <div id="method-buttons"></div>
+            <div id="method-buttons"><button type="button" disabled aria-pressed="false">Rounded recurrence</button><button type="button" disabled aria-pressed="true">Normalize each step</button><button type="button" disabled aria-pressed="false">Refresh every 64</button><button type="button" disabled aria-pressed="false">Refresh every 256</button><button type="button" disabled aria-pressed="false">Direct native</button><button type="button" disabled aria-pressed="false">Direct binary32</button></div>
           </fieldset>
+          <div id="bench-placeholder" class="loading-instrument" aria-hidden="true"><svg viewBox="0 0 460 220"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="115" cy="110" r="78"/><path d="M20 110h190M115 15v190"/><circle cx="345" cy="110" r="78"/><path d="M250 110h190M345 15v190"/></g></svg><p id="placeholder-label">Waiting for verified traces. No pair values are shown yet.</p></div>
           <div id="bench-data" hidden>
             <div class="instrument">
               <div class="drawing">
@@ -893,4 +894,4 @@ document.addEventListener('keydown', event => {
 });
 
 </script>
-<script type="module" src="app.js?v=8315164e9b9e"></script></body></html>
+<script type="module" src="app.js?v=f51e982bdfa0"></script></body></html>
