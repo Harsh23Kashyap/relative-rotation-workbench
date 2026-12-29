@@ -1,5 +1,7 @@
 # Phase / Pair
 
+[Open the public workbench](https://harsh23kashyap.github.io/relative-rotation-workbench/) · [Findings](FINDINGS.md) · [Arithmetic protocol](PROTOCOL.json)
+
 A relative-rotation workbench for reviewing an assumed low-precision implementation of recurrent RoPE. Inspect two positions, compare their saved rounded states with the ideal relative rotation, and export a review with a unit-vector error witness and direct-evaluation control.
 
 **Source:** Chen, Mun, Meng, Abdelfattah and Seo, [Hybrid Systolic Array Accelerator with Optimized Dataflow for Edge Large Language Model Inference](https://arxiv.org/abs/2507.09010v1), ISLPED 2025, Equation 6. The paper does not specify the recurrent unit’s arithmetic precision. This is a numerical assumption sweep; it does not reproduce the hardware, run an LLM, or measure energy, speed or downstream accuracy.
@@ -20,7 +22,7 @@ python3 -m http.server 8000 --directory site
 
 Open `http://127.0.0.1:8000/`. Saved states load in checksum-verified groups of eight angle pairs. All 336 compressed chunks collectively contain the full 36-setting traces; the browser requests only the selected group and its direct32 control. DecompressionStream and Web Crypto are required. Loading or checksum failures block old-result exports.
 
-Three workspaces cover the pair bench, full results and source assumptions. Review notes stay in local storage until exported. Exports describe calculations from saved states, not new experiments. The presentation editor is local; the scientific workspace is protected from direct rich-text editing.
+Three workspaces cover the pair bench, full results and source assumptions. Review notes stay in local storage until exported. Exports describe calculations from saved states, not new experiments. The presentation editor is local; the scientific workspace is protected from direct rich-text editing. Its HTML download is a styled static snapshot with disabled controls. Use the hosted workbench for pair calculations.
 
 ## Reproduce and check
 

@@ -783,3 +783,19 @@ h1 {
     display: none !important;
   }
 }
+
+#ui-toolbar, #ui-edit-bar, #ui-editor-modal { color: #243731 !important; color-scheme: light; }
+#ui-toolbar button, #ui-edit-bar button, #ui-editor-modal button { color: #243731; background: #f8faf8; }
+#ui-edit-bar input, #ui-edit-bar select, #ui-editor-modal textarea { color: #243731; background: #f8faf8; }
+#ui-edit-bar label { color: #243731 !important; }
+#ui-edit-bar { max-height: 60vh; overflow: auto; }
+.motion-disabled *, .motion-disabled *::before, .motion-disabled *::after { animation: none !important; transition: none !important; }
+
+nav button { transition: transform .16s; }
+nav button[aria-current]:hover { background: var(--ink); color: var(--paper); }
+
+#ui-edit-bar input, #ui-edit-bar select { color: #243731 !important; background: #f8faf8 !important; }
+#ui-edit-bar select:focus-visible { outline: 3px solid #853238 !important; outline-offset: 2px; }
+
+button { transition: transform .16s; }
+h1, h2 { letter-spacing: -.035em; }

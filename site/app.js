@@ -47,6 +47,13 @@ document.addEventListener("pointermove", (event) => {
 document.addEventListener("pointerleave", () =>
   document.body.classList.remove("pointer-active"),
 );
+let verified = false, reviewNote = "";
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+function syncPresentation() {
+  $("theme").setAttribute("aria-pressed", String(document.documentElement.classList.contains("dark")));
+  $("motion").setAttribute("aria-pressed", String(off));
+}
+
 const cache = new Map();
 const fmt = (n) =>
   n === 0
@@ -78,6 +85,7 @@ function stop() {
   if ($("stop")) $("stop").disabled = true;
 }
 function ready(value) {
+  verified = value;
   $("bench-data").hidden = !value;
   $("export").disabled = !value;
 }
@@ -123,6 +131,8 @@ async function loadTrace(row) {
   return values;
 }
 function setup() {
+  syncPresentation();
+  $("note").value = reviewNote;
   $("method-buttons").innerHTML = Object.entries(names)
     .map(
       ([id, name]) =>
@@ -166,8 +176,10 @@ async function select(worst = false) {
     $("load-status").textContent =
       "Saved traces verified. Pair calculations use binary64 in this browser.";
     render();
+    return true;
   } catch (error) {
     if (own === ticket) fail(error);
+    return false;
   }
 }
 function line(x, y, scale, cls) {
@@ -235,7 +247,7 @@ function curve() {
     `Full-trace maximum for angle pair ${state.j + 1}: ${fmt(peak)} at m = ${peakM}. Dashed marker: your first position.`;
 }
 function render() {
-  if (!trace) return;
+  if (!trace || !verified) return;
   $("export").disabled = false;
   selected = calculate(trace, state.m, state.m + state.gap);
   const p = selected,
@@ -276,7 +288,7 @@ function results() {
     })
     .join("");
   $("primary-table").innerHTML =
-    '<div class="table-scroll"><table><caption>Fixed primary: worst error at separation 750</caption><thead><tr><th>Width</th><th>Precision</th><th>Recurrence</th><th>Normalized</th><th>Difference</th></tr></thead><tbody>' +
+    '<div class="table-scroll" role="region" aria-label="Six primary comparisons" tabindex="0"><table><caption>Fixed primary: worst error at separation 750</caption><thead><tr><th>Width</th><th>Precision</th><th>Recurrence</th><th>Normalized</th><th>Difference</th></tr></thead><tbody>' +
     study.primary
       .map(
         (r) =>
@@ -296,9 +308,9 @@ function tab(name) {
   });
 }
 function config() {
-  return { state: { ...state }, note: $("note").value };
+  return { state: { ...state }, note: reviewNote };
 }
-function apply(saved) {
+async function apply(saved) {
   const s = saved?.state;
   if (
     !s ||
@@ -316,9 +328,10 @@ function apply(saved) {
   )
     throw new Error("Saved review format is invalid.");
   state = { ...s };
-  $("note").value = saved.note.slice(0, 4000);
+  reviewNote = saved.note.slice(0, 4000);
+  $("note").value = reviewNote;
   tab("bench");
-  select(false);
+  return await select(false);
 }
 function exportPair() {
   if ($("bench-data").hidden || !selected) return;
@@ -342,9 +355,9 @@ function exportPair() {
   a.download = "phase-pair-review.json";
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-  status("Review exported with its states, control and source assumptions.");
+  status("Review download prepared with its states, control and source assumptions.");
 }
-document.addEventListener("click", (event) => {
+document.addEventListener("click", async (event) => {
   const b = event.target.closest("button");
   if (!b) return;
   if (b.dataset.tab) {
@@ -371,22 +384,21 @@ document.addEventListener("click", (event) => {
   }
   switch (b.id) {
     case "retry":
-      if (study) select(false);
-      else boot();
+      if (study) { if (await select(false)) status("Saved data verified for the selected pair."); }
+      else await boot();
       break;
     case "worst":
       select(true);
       break;
     case "theme": {
-      const dark = document.documentElement.classList.toggle("dark");
-      b.setAttribute("aria-pressed", dark);
-      b.textContent = dark ? "Light view" : "Dark view";
+      document.documentElement.classList.toggle("dark");
+      syncPresentation();
       break;
     }
     case "motion":
       off = !off;
-      b.setAttribute("aria-pressed", off);
-      b.textContent = off ? "Motion on" : "Motion off";
+      syncPresentation();
+      document.documentElement.classList.toggle("motion-disabled", off);
       if (off) stop();
       break;
     case "stop":
@@ -394,7 +406,11 @@ document.addEventListener("click", (event) => {
       break;
     case "play": {
       stop();
-      if (off || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      if (state.m === 8192 - state.gap) {
+        status("At the last valid position. Choose an earlier first position to play.");
+        break;
+      }
+      if (off || reducedMotion.matches) {
         state.m = Math.min(state.m + 1, 8192 - state.gap);
         render();
         status("Motion is reduced: advanced one static step.");
@@ -425,8 +441,8 @@ document.addEventListener("click", (event) => {
           break;
         }
         undo = config();
-        apply(JSON.parse(raw));
-        status("Saved review restored. Undo restore keeps your previous pair.");
+        const loaded = await apply(JSON.parse(raw));
+        status(loaded ? "Saved review restored. Undo restore keeps your previous pair." : "Saved inputs selected, but trace data did not load. Retry to verify the pair before exporting.");
       } catch (e) {
         status(e.message);
       }
@@ -435,8 +451,8 @@ document.addEventListener("click", (event) => {
       if (undo) {
         const previous = undo;
         undo = config();
-        apply(previous);
-        status("Previous review restored.");
+        const loaded = await apply(previous);
+        status(loaded ? "Previous review restored." : "Previous inputs selected, but trace data did not load. Retry to verify the pair.");
       } else status("Nothing to undo.");
       break;
     case "clear":
@@ -473,6 +489,7 @@ document.addEventListener("change", (e) => {
   if (e.target.id === "table-gap") results();
 });
 document.addEventListener("input", (e) => {
+  if (e.target.id === "note") reviewNote = e.target.value;
   if (!["position", "position-number"].includes(e.target.id)) return;
   stop();
   const m = Number(e.target.value);
@@ -499,17 +516,25 @@ window.addEventListener("resize", () => {
     curve();
   }
 });
+reducedMotion.addEventListener("change", () => { if (reducedMotion.matches) stop(); });
+window.addEventListener("presentation-edit-open", stop);
+document.addEventListener("focusin", event => { if (event.target.closest("button,input,select,textarea,a,summary")) stop(); });
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) stop();
 });
-new IntersectionObserver((entries) => {
+const phaseObserver = new IntersectionObserver((entries) => {
   if (!entries[0].isIntersecting) stop();
-}).observe($("phase"));
+});
+phaseObserver.observe($("phase"));
 new MutationObserver(() => {
-  if (study && !$("method-buttons").children.length) {
+  stop();
+  if (study) {
     setup();
     results();
-    render();
+    ready(verified);
+    if (verified) render();
+    phaseObserver.disconnect();
+    if ($("phase")) phaseObserver.observe($("phase"));
   }
 }).observe($("ui-content"), { childList: true });
 async function boot() {
@@ -517,13 +542,24 @@ async function boot() {
     const response = await fetch("study.json", { cache: "no-cache" });
     if (!response.ok)
       throw new Error(`Study returned HTTP ${response.status}.`);
-    study = await response.json();
-    if (study.settings?.length !== 36)
+    const candidate = await response.json();
+    if (candidate.settings?.length !== 36)
       throw new Error("Study cohort is incomplete.");
+    study = candidate;
     results();
     await select(true);
   } catch (e) {
     fail(e);
   }
 }
+syncPresentation();
 boot();
+
+document.addEventListener("keydown", event => {
+  if ((event.metaKey || event.ctrlKey) && event.key === "e") { event.preventDefault(); window.openEditor(); }
+  if (event.key === "Escape") {
+    if ($("ui-editor-modal").style.display !== "none") window.closeSourceEditor();
+    else if ($("ui-edit-bar").style.display !== "none") window.cancelEdits();
+  }
+  if ((event.metaKey || event.ctrlKey) && event.key === "0") { event.preventDefault(); window.adjSize(1 - Number(document.documentElement.style.getPropertyValue("--font-scale") || 1)); }
+});
