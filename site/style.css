@@ -602,11 +602,15 @@ footer span {
     font-size: 0.8rem;
   }
   nav {
-    gap: 2px;
+    flex-wrap: wrap;
+    gap: 4px;
+    overflow: visible;
   }
   nav button {
+    max-inline-size: 100%;
     padding: 10px 12px;
     font-size: 0.85rem;
+    white-space: normal;
   }
   .bench-top {
     display: block;
@@ -616,7 +620,7 @@ footer span {
   }
   .selectors {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
   .selectors fieldset {
@@ -650,7 +654,7 @@ footer span {
     grid-column: 1/-1;
   }
   .position-bar {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
   .position-bar input[type="range"] {
@@ -805,3 +809,22 @@ h1, h2 { letter-spacing: -.035em; }
 .loading-instrument svg { width: 100%; max-width: 460px; opacity: .45; }
 .loading-instrument p { max-width: 24ch; margin: 0; }
 @media (max-width: 700px) { .loading-instrument { grid-template-columns: 1fr; min-height: 500px; padding: 24px; } }
+
+@media (max-width: 400px) {
+  .selectors {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .selectors select,
+  .position-bar input {
+    box-sizing: border-box;
+    min-inline-size: 0;
+    inline-size: 100%;
+    margin-inline: 0;
+  }
+  .selectors #frequency {
+    min-width: 0;
+  }
+  .position-bar button {
+    white-space: normal;
+  }
+}
