@@ -244,7 +244,7 @@ function curve() {
   }
   const phone = matchMedia("(max-width:650px)").matches,
     span = phone ? 335 : 815;
-  $("curve").setAttribute("viewBox", phone ? "0 0 450 210" : "0 0 900 210");
+  $("curve").setAttribute("viewBox", phone ? "0 0 450 180" : "0 0 900 210");
   const top = peak || 1,
     path = points
       .map(
@@ -254,6 +254,7 @@ function curve() {
       .join(" ");
   $("curve").innerHTML =
     `<title>Relative error at separation ${state.gap}</title><line x1="85" y1="165" x2="${85 + span}" y2="165" class="axis"/><line x1="85" y1="30" x2="85" y2="165" class="axis"/><path d="${path}" fill="none" class="first" stroke-width="2.5"/><line x1="${85 + (state.m / maxM) * span}" y1="25" x2="${85 + (state.m / maxM) * span}" y2="165" class="second-line" stroke-dasharray="4 5"/><circle cx="${85 + (peakM / maxM) * span}" cy="30" r="4" fill="currentColor"/><text x="85" y="193" font-size="16">m = 0</text><text x="${85 + span}" y="193" text-anchor="end" font-size="16">m = ${maxM}</text><text x="8" y="35" font-size="14">${esc(fmt(peak))}</text><text x="32" y="165" font-size="14">0</text>`;
+  $("curve-scale").textContent = `First position runs from m = 0 to m = ${maxM}, left to right. Relative error runs from 0 to ${fmt(peak)}, bottom to top.`;
   $("curve-summary").textContent =
     `Full-trace maximum for angle pair ${state.j + 1}: ${fmt(peak)} at m = ${peakM}. Dashed marker: your first position.`;
 }

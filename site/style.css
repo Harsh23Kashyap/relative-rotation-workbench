@@ -828,3 +828,9 @@ h1, h2 { letter-spacing: -.035em; }
     white-space: normal;
   }
 }
+
+.curve-scale { display: none; }
+@media (max-width: 650px) {
+  #curve text { display: none; }
+  .curve-scale { display: block; font-size: 0.875rem; }
+}
